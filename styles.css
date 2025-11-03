@@ -1,0 +1,53 @@
+body{
+    background-color: rgb(242, 241, 241);
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;              
+    margin: 0;   
+    padding: 20px;
+    min-height: 100vh;               
+}
+
+img{
+    width: 500px;
+    height: 500px;
+    margin-bottom: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.div1, .div2, .div3, .div4{
+    background-color: white;
+    border: 1px solid #ccc;
+    margin-bottom: 40px;
+    display: inline-block;
+    max-width: 500px;
+}
+
+h2{
+    margin-left: 10px;
+}
+
+p{
+    display: block;
+    justify-content: space-between;
+    align-items: end;
+}
+
+div p{
+    margin-left: 10px;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.date{
+  font-size: 16px;
+  color: #666;
+  margin-right: 5px;
+}
